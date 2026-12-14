@@ -1,0 +1,18 @@
+name: Task
+description: A backlog ticket linked to the MVP
+labels: ["task"]
+body:
+  - type: input
+    id: mvp
+    attributes: {label: MVP ID, placeholder: "MVP-1"}
+  - type: textarea
+    id: goal
+    attributes: {label: Goal}
+    validations: {required: true}
+  - type: textarea
+    id: acceptance
+    attributes: {label: Acceptance criteria (Definition of Done)}
+    validations: {required: true}
+  - type: dropdown
+    id: clo
+    attributes: {label: CLO, options: [CLO1, CLO3, CLO1 + CLO3]}
