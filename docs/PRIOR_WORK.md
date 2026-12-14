@@ -1,7 +1,7 @@
 # Prior-Work Snapshot
 
-- **Snapshot date:** 2026-12-12
-- **Repository baseline:** https://github.com/nazly717/spam-transformers-vs-classical, branch `main`, commit `` — initial setup with README.md only.
+- **Snapshot date:** 2026-12-14
+- **Repository baseline:** https://github.com/, branch `main`, commit `` — initial setup with README.md only.
 
 ## Work completed before the sprint
 | Asset | Source | Status |
